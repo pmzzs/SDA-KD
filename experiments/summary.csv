@@ -1,0 +1,10 @@
+model,domain,accuracy
+baseline,clean,95.22
+baseline,corrupted,13.33
+baseline,aligned,16.6
+sda,clean,89.57000000000001
+sda,corrupted,9.1
+sda,aligned,16.09
+sda_kd,clean,95.30999999999999
+sda_kd,corrupted,14.56
+sda_kd,aligned,16.68
